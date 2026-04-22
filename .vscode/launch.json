@@ -1,0 +1,91 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "Java_c0dbd5da"
+        },
+        {
+            "type": "java",
+            "name": "GuessNum",
+            "request": "launch",
+            "mainClass": "GuessNum",
+            "projectName": "Java_c0dbd5da"
+        },
+        {
+            "type": "java",
+            "name": "JavaTestClass",
+            "request": "launch",
+            "mainClass": "JavaTestClass",
+            "projectName": "Java_c0dbd5da"
+        },
+        {
+            "type": "java",
+            "name": "useAbst",
+            "request": "launch",
+            "mainClass": "useAbst",
+            "projectName": "Java_c0dbd5da"
+        },
+        {
+            "type": "java",
+            "name": "ConstructorChaining",
+            "request": "launch",
+            "mainClass": "ConstructorChaining",
+            "projectName": "Java_c0dbd5da"
+        },
+        {
+            "type": "java",
+            "name": "SwapClass",
+            "request": "launch",
+            "mainClass": "SwapClass",
+            "projectName": "Java_c0dbd5da"
+        },
+        {
+            "type": "java",
+            "name": "SwapInstance",
+            "request": "launch",
+            "mainClass": "SwapInstance",
+            "projectName": "Java_c0dbd5da"
+        },
+        {
+            "type": "java",
+            "name": "SwapLocal",
+            "request": "launch",
+            "mainClass": "SwapLocal",
+            "projectName": "Java_c0dbd5da"
+        },
+        {
+            "type": "java",
+            "name": "Test",
+            "request": "launch",
+            "mainClass": "Test",
+            "projectName": "Java_c0dbd5da"
+        },
+        {
+            "type": "java",
+            "name": "Constructor",
+            "request": "launch",
+            "mainClass": "Constructor",
+            "projectName": "Java_c0dbd5da"
+        },
+        {
+            "type": "java",
+            "name": "Swap2",
+            "request": "launch",
+            "mainClass": "Swap2",
+            "projectName": "Java_c0dbd5da"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
